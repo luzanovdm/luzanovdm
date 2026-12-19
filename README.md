@@ -18,4 +18,4 @@ across Web, iOS, and Telegram — owning product, design, copy, and marketing wh
 - [**career-agent**](https://github.com/luzanovdm/career-agent) — local-first job search workspace in SQLite run through your coding agent; nothing is sent without you.
 - [**cipherleaf**](https://github.com/luzanovdm/cipherleaf) — native macOS SwiftUI editor for `SOPS + age` encrypted files; plaintext stays in memory.
 
-Writing (RU): [luzanov.dev/ru/blog](https://luzanov.dev/ru/blog/) · [Telegram](https://t.me/luzanovdm)
+Writing (RU): [luzanov.dev/ru/blog](https://luzanov.dev/ru/blog/) · [Telegram](https://t.me/luzanov_dev)
